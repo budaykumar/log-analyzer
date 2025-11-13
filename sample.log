@@ -1,0 +1,5 @@
+2025-10-01 10:00:00 INFO Starting service
+2025-10-01 10:01:00 ERROR Failed to connect to DB: timeout
+2025-10-01 10:02:00 WARNING Disk space low
+2025-10-01 10:03:00 ERROR Failed to connect to DB: timeout
+2025-10-01 10:04:00 INFO Request processed

@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "INFO": 2,
+    "ERROR": 2,
+    "WARNING": 1
+  },
+  "top_messages": [
+    [
+      "10:00:00 INFO Starting service",
+      1
+    ],
+    [
+      "10:01:00 ERROR Failed to connect to DB: timeout",
+      1
+    ],
+    [
+      "10:02:00 WARNING Disk space low",
+      1
+    ],
+    [
+      "10:03:00 ERROR Failed to connect to DB: timeout",
+      1
+    ],
+    [
+      "10:04:00 INFO Request processed",
+      1
+    ]
+  ],
+  "sample_logs": {
+    "INFO": [
+      "10:00:00 INFO Starting service",
+      "10:04:00 INFO Request processed"
+    ],
+    "ERROR": [
+      "10:01:00 ERROR Failed to connect to DB: timeout",
+      "10:03:00 ERROR Failed to connect to DB: timeout"
+    ],
+    "WARNING": [
+      "10:02:00 WARNING Disk space low"
+    ]
+  }
+}
